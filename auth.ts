@@ -10,10 +10,12 @@ interface GitHubProfile {
 }
 
 export const { handlers, auth, signIn, signOut } = NextAuth({
+  trustHost: true,
   providers: [
     GitHub({
       clientId: process.env.GITHUB_ID!,
       clientSecret: process.env.GITHUB_SECRET!,
+      checks: ["state"],
     }),
   ],
   callbacks: {
