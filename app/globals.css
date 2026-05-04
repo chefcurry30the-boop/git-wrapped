@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: var(--gw-bg, #0a0a0f);
+  --foreground: var(--gw-text, #ffb000);
 }
 
 @theme inline {
@@ -12,15 +12,41 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background: var(--gw-bg, #0a0a0f);
+  color: var(--gw-text, #ffb000);
+  transition: background 0.6s ease, color 0.4s ease;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--gw-bg, #0a0a0f);
+  color: var(--gw-text, #ffb000);
+  font-family: var(--gw-font-body, 'Share Tech Mono', monospace);
+  min-height: 100vh;
+  transition: background 0.6s ease, color 0.4s ease;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--gw-surface, #111118);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gw-accent, #ffb000);
+  border-radius: 3px;
+}
+
+/* Selection */
+::selection {
+  background: var(--gw-accent, #ffb000);
+  color: var(--gw-bg, #0a0a0f);
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
 }

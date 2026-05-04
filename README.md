@@ -29,6 +29,40 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
+## Development Tools
+
+This project uses [gstack](https://github.com/garrytan/gstack) for advanced AI-assisted development workflows.
+
+### Install gstack
+
+```bash
+git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.claude/skills/gstack
+cd ~/.claude/skills/gstack && ./setup
+```
+
+### Available gstack skills
+
+- `/browse` — Web browsing via headless browser (use this instead of MCP chrome tools)
+- `/review` — Code review
+- `/ship` — Ship code
+- `/land-and-deploy` — Deploy workflows
+- `/canary` — Canary deployments
+- `/qa`, `/qa-only` — QA testing
+- `/design-consultation`, `/design-shotgun`, `/design-html`, `/design-review` — Design workflows
+- `/plan-ceo-review`, `/plan-eng-review`, `/plan-design-review`, `/plan-devex-review` — Planning reviews
+- `/office-hours` — Office hours
+- `/retro` — Retrospectives
+- `/investigate` — Debugging
+- `/benchmark` — Benchmarking
+- `/careful`, `/freeze`, `/guard`, `/unfreeze` — Safety modes
+- `/setup-browser-cookies`, `/setup-deploy`, `/setup-gbrain` — Setup helpers
+- `/autoplan`, `/codex`, `/cso` — Advanced planning
+- `/document-release` — Release docs
+- `/learn` — Learning mode
+- `/gstack-upgrade` — Upgrade gstack
+
+See [CLAUDE.md](./CLAUDE.md) for project-specific instructions.
+
 ## Deploy on Vercel
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
